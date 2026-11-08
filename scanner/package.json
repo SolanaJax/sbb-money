@@ -1,0 +1,14 @@
+{
+  "name": "sbb-scanner",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "scan": "node --env-file=../.env run.js",
+    "index": "node build-index.js"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.99.0",
+    "@streamflow/stream": "^13.4.0",
+    "bs58": "^5.0.0"
+  }
+}

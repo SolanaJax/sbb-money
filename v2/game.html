@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game: SBB Money</title>
+<meta name="description" content="A small game: bring your friends to the vault, one at a time, past the bears, red candles and rugs.">
+<meta name="theme-color" content="#130C30">
+<link rel="icon" type="image/png" href="img/favicon-64.png">
+<link rel="stylesheet" href="site.css?v=1">
+</head>
+<body class="game-only">
+<header class="top">
+  <div class="top-inner">
+    <a class="home" href="/"><img src="img/pfp-128.png" alt="" width="40" height="40"><span class="brand">sbb<b>.money</b></span></a>
+    <nav class="links" aria-label="Site">
+      <a class="nav" href="/sources">Sources</a>
+      <a class="nav" href="/faq">FAQ</a>
+      <a class="nav x" href="https://x.com/SOLBigBrain" target="_blank" rel="noopener noreferrer"><span class="x-lead">Follow me on</span> <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span class="sr-only">X</span> <span class="x-handle">@SOLBigBrain</span></a>
+    </nav>
+  </div>
+</header>
+
+<main class="game-page">
+  <div class="game-board">
+    <button type="button" id="game-mute" class="game-mute" aria-label="Sound off" aria-pressed="false" hidden><svg class="on" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4 9h4l5-4v14l-5-4H4z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg><svg class="off" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4 9h4l5-4v14l-5-4H4z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m16 9 6 6m0-6-6 6"/></svg></button>
+    <canvas id="game" role="img" aria-label="The game board: the vault at the top, your friends at the bottom, lanes of red candles, bears and more between"></canvas>
+    <div id="game-overlay" class="game-overlay">
+      <h1 id="overlay-title">Get your friends to the <span class="gold">vault</span></h1>
+      <p id="overlay-text" class="game-sub">Bring them across one at a time. Dodge the red candles, bears and worse.</p>
+      <p id="overlay-help">Your friend follows one step behind you. Walk them into the vault at the top, then go back down for the next one. If you get hit, it's over.</p>
+      <button type="button" id="game-start" disabled>Loading…</button>
+      <div class="game-keys keys-board">
+        <span class="keycaps" aria-hidden="true"><kbd class="k-up">W</kbd><kbd class="k-left">A</kbd><kbd class="k-down">S</kbd><kbd class="k-right">D</kbd></span>
+        <span class="keys-or" aria-hidden="true">or</span>
+        <span class="keycaps" aria-hidden="true"><kbd class="k-up">↑</kbd><kbd class="k-left">←</kbd><kbd class="k-down">↓</kbd><kbd class="k-right">→</kbd></span>
+        <span><span class="sr-only">W A S D or the arrow keys </span>to move</span>
+      </div>
+      <div class="game-keys keys-touch">
+        <span class="swipe" aria-hidden="true"><svg viewBox="0 0 48 48" width="48" height="48"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M24 6v36M6 24h36M19 11l5-5 5 5M19 37l5 5 5-5M11 19l-5 5 5 5M37 19l5 5-5 5"/></svg><i></i></span>
+        <span>Swipe the way you want to go</span>
+      </div>
+    </div>
+  </div>
+</main>
+<script src="game-sound.js?v=1"></script>
+<script src="game.js?v=2"></script>
+</body>
+</html>

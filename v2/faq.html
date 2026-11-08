@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ: SBB Money</title>
+<meta name="description" content="Is sbb.money safe, what it costs, how to claim forgotten funds, why a wallet shows less or nothing, how the Help a friend finder works, and how to report a problem.">
+<meta name="theme-color" content="#130C30">
+<link rel="icon" type="image/png" href="img/favicon-64.png">
+<link rel="stylesheet" href="site.css?v=1">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <a class="home" href="/"><img src="img/pfp-128.png" alt="" width="40" height="40"><span class="brand">sbb<b>.money</b></span></a>
+    <nav class="links" aria-label="Site">
+      <a class="nav" href="/sources">Sources</a>
+      <a class="nav" href="/faq" aria-current="page">FAQ</a>
+      <a class="nav x" href="https://x.com/SOLBigBrain" target="_blank" rel="noopener noreferrer"><span class="x-lead">Follow me on</span> <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span class="sr-only">X</span> <span class="x-handle">@SOLBigBrain</span></a>
+    </nav>
+  </div>
+</header>
+
+<main class="page-narrow">
+  <section class="page-hero">
+    <div>
+      <h1>Frequently asked <span class="gold">questions</span></h1>
+      <div class="actions"><a class="cta" href="/">Check a wallet</a></div>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="vault">
+        <i class="bolt" style="left:50%;top:4%"></i><i class="bolt" style="left:82.5%;top:17.5%"></i><i class="bolt" style="left:96%;top:50%"></i><i class="bolt" style="left:82.5%;top:82.5%"></i>
+        <i class="bolt" style="left:50%;top:96%"></i><i class="bolt" style="left:17.5%;top:82.5%"></i><i class="bolt" style="left:4%;top:50%"></i><i class="bolt" style="left:17.5%;top:17.5%"></i>
+      </div>
+      <span class="coin" style="--s:30px;left:-4%;top:34%">$</span>
+      <span class="spark" style="--s:14px;right:8%;top:8%">✦</span>
+      <div class="floor"></div>
+      <img class="ape" src="img/monkey-stand.webp?v=1" alt="" width="388" height="606">
+    </div>
+  </section>
+
+  <details class="qa">
+    <summary><h2>Is it safe to use?</h2></summary>
+    <div class="qa-body">
+      <p>Searching only needs a public wallet address and only reads public blockchain data, so you never connect a wallet just to look.</p>
+      <p>If you use a one-step withdrawal, you connect the wallet that owns the money. The page shows what you will get before you approve, your wallet shows exactly what you sign, and it only ever pays into that same wallet.</p>
+      <p>We never ask for your recovery phrase or private key. Anyone who does, or who offers to "recover" funds for you, is a scammer.</p>
+    </div>
+  </details>
+
+  <details class="qa">
+    <summary><h2>How can I claim the money myself?</h2></summary>
+    <div class="qa-body">
+      <p>For many positions, the result card has a one-step button: connect the wallet that owns it, and it pays straight back into that same wallet. You see what you'll get before you approve anything.</p>
+      <p>For anything else, I recommend popping into your favorite AI coding tool and telling it someone told you that you supposedly have X left in Y protocol with Z wallet address, and asking how you can recover it. It may ask some questions, but it should create your own personalized page.</p>
+    </div>
+  </details>
+
+  <details class="qa">
+    <summary><h2>Does it cost anything?</h2></summary>
+    <div class="qa-body">
+      <p>No, sbb.money takes nothing. A one-step withdrawal costs Solana's network fee, under 0.001 SOL a step. If it opens a new token account in your wallet, that holds a refundable deposit of about 0.002 SOL.</p>
+      <p>A few apps charge their own withdrawal fee. The step shows it before you approve.</p>
+    </div>
+  </details>
+
+  <details class="qa">
+    <summary><h2>Why doesn't my wallet show anything?</h2></summary>
+    <div class="qa-body">
+      <p>Most likely nothing was left in the places we check, or less than $1 of it can still come back. The data is a snapshot, so positions newer than the date shown are not in it yet.</p>
+      <p>The full list of places is on the <a href="/sources">sources page</a>.</p>
+    </div>
+  </details>
+
+  <details class="qa">
+    <summary><h2>Why is the amount lower than what I'm owed?</h2></summary>
+    <div class="qa-body">
+      <p>Some apps lent their deposits out, so only part of what you're owed is there in cash today. The result shows the full figure as "on paper".</p>
+      <p>Tokens that hardly trade count only up to what their market can take, and everything is valued at the prices of the day it was checked.</p>
+    </div>
+  </details>
+
+  <details class="qa">
+    <summary><h2>How up to date is it?</h2></summary>
+    <div class="qa-body">
+      <p>Each source was checked on the date shown on its result, at that day's prices. If you withdrew since then, you'll still see the old figure.</p>
+      <p>Marketplace offer deposits, token accounts and NFT deposits are checked live when you search.</p>
+    </div>
+  </details>
+
+  <details class="qa">
+    <summary><h2>What does "Also on Jupiter" mean?</h2></summary>
+    <div class="qa-body">
+      <p>The tool it names, usually Jupiter's portfolio page, already shows that position. "Not on Jupiter" means it doesn't show there.</p>
+    </div>
+  </details>
+
+  <details class="qa">
+    <summary><h2>Can I check more than one wallet?</h2></summary>
+    <div class="qa-body">
+      <p>Yes, paste up to 10 addresses at once, one per line or separated by spaces or commas. Each wallet gets its own results.</p>
+    </div>
+  </details>
+
+  <details class="qa">
+    <summary><h2>How does your friend-finding tool work?</h2></summary>
+    <div class="qa-body">
+      <p>For every wallet that is owed money, I grabbed every wallet it interacted with that was not a smart contract, and made a log. This is exactly how I found my co-worker was owed money: I had sent him 0.5 SOL at some point in the past, so when I checked my wallet, his showed up as having $100K forgotten.</p>
+      <p>This is a powerful tool, and I hope it helps you find money in a lost wallet or a friend's wallet.</p>
+    </div>
+  </details>
+
+  <details class="qa">
+    <summary><h2>What are your sources to find lost or stuck money?</h2></summary>
+    <div class="qa-body">
+      <p>Most of the old Solana DeFi protocols from 2021, forgotten bids in the old Serum DEX, bids in old NFT auctions, and so on. The full list is on the <a href="/sources">sources page</a>.</p>
+      <p>If you know a source with stuck funds that we're missing, reach out to me and I'll get it added.</p>
+    </div>
+  </details>
+
+  <details class="qa">
+    <summary><h2>Why did you build this website?</h2></summary>
+    <div class="qa-body">
+      <p>While auditing my old DeFi transactions from 2021–22, I noticed I had a lot of stuff staked that I'd forgotten about, and claims I never finished claiming. That made me research every protocol where money may have been forgotten.</p>
+      <p>It helped a co-worker find $100K he had in an old Saber mSOL-SOL pool, which he was able to claim just a bit ago. So I figured I would make all my data public for others to find out if they have some forgotten money.</p>
+    </div>
+  </details>
+
+  <details class="qa">
+    <summary><h2>How can I send a tip or a thank-you?</h2></summary>
+    <div class="qa-body">
+      <p>No need. Please pay it forward and do something kind for someone else.</p>
+    </div>
+  </details>
+
+  <details class="qa">
+    <summary><h2>Found a bug, or the claim transaction didn't work?</h2></summary>
+    <div class="qa-body">
+      <p>Hit me up on Telegram at <a href="https://t.me/SOLBigBrain" target="_blank" rel="noopener noreferrer">@SOLBigBrain</a> and let me know in detail, and I'll try to get it resolved.</p>
+    </div>
+  </details>
+</main>
+
+<footer class="foot">
+  <div class="foot-inner">
+    <a class="home" href="/"><img src="img/pfp-128.png" alt="" width="40" height="40"><span class="brand">sbb<b>.money</b></span></a>
+    <nav aria-label="Footer"><a href="/sources">Sources</a><a href="/faq">FAQ</a><a href="https://x.com/SOLBigBrain" target="_blank" rel="noopener noreferrer">X @SOLBigBrain</a></nav>
+    <p>Independent and not affiliated with any protocol. Nothing here is financial advice.</p>
+  </div>
+</footer>
+</body>
+</html>

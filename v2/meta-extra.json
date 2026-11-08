@@ -1,0 +1,870 @@
+{
+ "builtAt": "2026-11-08T13:15:35.994Z",
+ "sources": {
+  "program-buffers": {
+   "canComeBackUsd": 537634,
+   "notOnJupiterUsd": 537634,
+   "wallets": 1587
+  },
+  "candy-machine": {
+   "canComeBackUsd": 2613830,
+   "notOnJupiterUsd": 2613830,
+   "wallets": 11921
+  },
+  "vote-dead": {
+   "canComeBackUsd": 3750709,
+   "notOnJupiterUsd": 3750709,
+   "wallets": 5524
+  },
+  "dead-lsts": {
+   "canComeBackUsd": 401138,
+   "notOnJupiterUsd": 401138,
+   "wallets": 31
+  },
+  "marinade-tickets": {
+   "canComeBackUsd": 97120,
+   "notOnJupiterUsd": 0,
+   "wallets": 714
+  },
+  "tensor": {
+   "canComeBackUsd": 275476,
+   "notOnJupiterUsd": 0,
+   "wallets": 2969
+  },
+  "magic-eden": {
+   "canComeBackUsd": 1707784,
+   "notOnJupiterUsd": 0,
+   "wallets": 11815
+  },
+  "jupiter-lo-v1": {
+   "canComeBackUsd": 599902,
+   "notOnJupiterUsd": 0,
+   "wallets": 6741
+  },
+  "tribeca": {
+   "canComeBackUsd": 1848,
+   "notOnJupiterUsd": 0,
+   "wallets": 147
+  },
+  "realms": {
+   "canComeBackUsd": 1123871,
+   "notOnJupiterUsd": 0,
+   "wallets": 876
+  },
+  "bonfida-vesting": {
+   "canComeBackUsd": 1936706,
+   "notOnJupiterUsd": 1936706,
+   "wallets": 163
+  },
+  "streamflow": {
+   "canComeBackUsd": 7402579,
+   "notOnJupiterUsd": 0,
+   "wallets": 3020
+  },
+  "serum-orders": {
+   "canComeBackUsd": 450874,
+   "notOnJupiterUsd": 450874,
+   "wallets": 15560
+  },
+  "unused-programs": {
+   "canComeBackUsd": 2352946,
+   "notOnJupiterUsd": 2352946,
+   "wallets": 5089
+  },
+  "wormhole": {
+   "canComeBackUsd": 1496428,
+   "notOnJupiterUsd": 1496428,
+   "wallets": 1764
+  },
+  "metaplex-auction-sales": {
+   "canComeBackUsd": 4088,
+   "notOnJupiterUsd": 4088,
+   "wallets": 29
+  },
+  "metaplex-fixed-price": {
+   "canComeBackUsd": 5781,
+   "notOnJupiterUsd": 5781,
+   "wallets": 47
+  },
+  "psyoptions": {
+   "canComeBackUsd": 743986,
+   "notOnJupiterUsd": 743986,
+   "wallets": 555
+  },
+  "armada": {
+   "canComeBackUsd": 507168,
+   "notOnJupiterUsd": 507168,
+   "wallets": 291
+  },
+  "ratex": {
+   "canComeBackUsd": 155061,
+   "notOnJupiterUsd": 0,
+   "wallets": 1907
+  },
+  "01-exchange": {
+   "canComeBackUsd": 107420,
+   "notOnJupiterUsd": 0,
+   "wallets": 1237
+  },
+  "amulet": {
+   "canComeBackUsd": 16041,
+   "notOnJupiterUsd": 16041,
+   "wallets": 73
+  },
+  "openbook-v1": {
+   "canComeBackUsd": 337810,
+   "notOnJupiterUsd": 337810,
+   "wallets": 50146
+  },
+  "serum-rent": {
+   "canComeBackUsd": 3281373,
+   "notOnJupiterUsd": 3281373,
+   "wallets": 480451
+  },
+  "lookup-tables": {
+   "canComeBackUsd": 41323,
+   "notOnJupiterUsd": 41323,
+   "wallets": 3571
+  },
+  "stake-inactive": {
+   "canComeBackUsd": 3275079760,
+   "notOnJupiterUsd": 0,
+   "wallets": 89551,
+   "notInTotals": true
+  },
+  "auction-house-fees": {
+   "canComeBackUsd": 127482,
+   "notOnJupiterUsd": 127482,
+   "wallets": 171
+  },
+  "gem-farm": {
+   "canComeBackUsd": 24338,
+   "notOnJupiterUsd": 24338,
+   "wallets": 150
+  },
+  "stakepoint": {
+   "canComeBackUsd": 145494,
+   "notOnJupiterUsd": 145494,
+   "wallets": 247
+  },
+  "raydium-farms": {
+   "canComeBackUsd": 9145417,
+   "notOnJupiterUsd": 0,
+   "wallets": 29465
+  },
+  "raydium-staking": {
+   "canComeBackUsd": 74493563,
+   "notOnJupiterUsd": 0,
+   "wallets": 42995,
+   "notInTotals": true
+  },
+  "serum-old": {
+   "canComeBackUsd": 454316,
+   "notOnJupiterUsd": 454316,
+   "wallets": 515
+  },
+  "quarry-other": {
+   "canComeBackUsd": 1385083,
+   "notOnJupiterUsd": 0,
+   "wallets": 2260
+  },
+  "mercurial": {
+   "canComeBackUsd": 487910,
+   "notOnJupiterUsd": 0,
+   "wallets": 454
+  },
+  "token-swap": {
+   "canComeBackUsd": 186668,
+   "notOnJupiterUsd": 186668,
+   "wallets": 1348
+  },
+  "aldrin": {
+   "canComeBackUsd": 19184,
+   "notOnJupiterUsd": 19184,
+   "wallets": 235
+  },
+  "hubble": {
+   "canComeBackUsd": 34983,
+   "notOnJupiterUsd": 20968,
+   "wallets": 256
+  },
+  "audaces": {
+   "canComeBackUsd": 13681,
+   "notOnJupiterUsd": 13681,
+   "wallets": 131
+  },
+  "sendit": {
+   "canComeBackUsd": 31503,
+   "notOnJupiterUsd": 31503,
+   "wallets": 29
+  },
+  "meteora-dlmm-rent": {
+   "canComeBackUsd": 345603,
+   "notOnJupiterUsd": 345603,
+   "wallets": 32629
+  },
+  "token-2022-withheld": {
+   "canComeBackUsd": 50084,
+   "notOnJupiterUsd": 50084,
+   "wallets": 89
+  },
+  "kamino-farms-rent": {
+   "canComeBackUsd": 57838,
+   "notOnJupiterUsd": 57838,
+   "wallets": 26770
+  },
+  "durable-nonces": {
+   "canComeBackUsd": 41229,
+   "notOnJupiterUsd": 41229,
+   "wallets": 16283
+  },
+  "mango-v4-rent": {
+   "canComeBackUsd": 31960,
+   "notOnJupiterUsd": 31960,
+   "wallets": 7370
+  },
+  "meteora-damm-v2-rent": {
+   "canComeBackUsd": 15247,
+   "notOnJupiterUsd": 15247,
+   "wallets": 1576
+  },
+  "orca-whirlpool-rent": {
+   "canComeBackUsd": 6082,
+   "notOnJupiterUsd": 6082,
+   "wallets": 1113
+  },
+  "raydium-clmm-rent": {
+   "canComeBackUsd": 5160,
+   "notOnJupiterUsd": 5160,
+   "wallets": 999
+  },
+  "clockwork-threads": {
+   "canComeBackUsd": 4138,
+   "notOnJupiterUsd": 4138,
+   "wallets": 25
+  },
+  "zebec": {
+   "canComeBackUsd": 11884,
+   "notOnJupiterUsd": 11884,
+   "wallets": 206
+  },
+  "meanfi": {
+   "canComeBackUsd": 2052,
+   "notOnJupiterUsd": 2052,
+   "wallets": 50
+  },
+  "magic-eden-pools": {
+   "canComeBackUsd": 437970,
+   "notOnJupiterUsd": 368840,
+   "wallets": 5948
+  },
+  "hyperspace": {
+   "canComeBackUsd": 145319,
+   "notOnJupiterUsd": 145319,
+   "wallets": 816
+  },
+  "magic-eden-launchpad": {
+   "canComeBackUsd": 68009,
+   "notOnJupiterUsd": 68009,
+   "wallets": 409
+  },
+  "sandglass": {
+   "canComeBackUsd": 39469,
+   "notOnJupiterUsd": 0,
+   "wallets": 134
+  },
+  "sharky": {
+   "canComeBackUsd": 5905,
+   "notOnJupiterUsd": 0,
+   "wallets": 1918
+  },
+  "citrus": {
+   "canComeBackUsd": 3931,
+   "notOnJupiterUsd": 0,
+   "wallets": 8
+  },
+  "hydra": {
+   "canComeBackUsd": 3449,
+   "notOnJupiterUsd": 3449,
+   "wallets": 104
+  },
+  "formfunction-editions": {
+   "canComeBackUsd": 3189,
+   "notOnJupiterUsd": 3189,
+   "wallets": 523
+  },
+  "pump-creator-fees": {
+   "canComeBackUsd": 948934,
+   "notOnJupiterUsd": 0,
+   "wallets": 89211
+  },
+  "meteora-lock-fees": {
+   "canComeBackUsd": 293199,
+   "notOnJupiterUsd": 0,
+   "wallets": 10571
+  },
+  "raydium-locked-fees": {
+   "canComeBackUsd": 226126,
+   "notOnJupiterUsd": 226126,
+   "wallets": 1462
+  },
+  "launchlab-creator-fees": {
+   "canComeBackUsd": 12461,
+   "notOnJupiterUsd": 12461,
+   "wallets": 2454
+  },
+  "meteora-dbc-fees": {
+   "canComeBackUsd": 12124,
+   "notOnJupiterUsd": 3459,
+   "wallets": 465
+  },
+  "raydium-creator-fees": {
+   "canComeBackUsd": 8663,
+   "notOnJupiterUsd": 8663,
+   "wallets": 107
+  },
+  "realms-proposal-deposits": {
+   "canComeBackUsd": 3187,
+   "notOnJupiterUsd": 3187,
+   "wallets": 43
+  },
+  "aurory-staking": {
+   "canComeBackUsd": 92413,
+   "notOnJupiterUsd": 0,
+   "wallets": 2390
+  },
+  "strata-bonding": {
+   "canComeBackUsd": 108813,
+   "notOnJupiterUsd": 108813,
+   "wallets": 1774
+  },
+  "star-atlas-polis-locker": {
+   "canComeBackUsd": 9364,
+   "notOnJupiterUsd": 0,
+   "wallets": 874
+  },
+  "star-atlas-atlas-staking": {
+   "canComeBackUsd": 16506,
+   "notOnJupiterUsd": 0,
+   "wallets": 1457
+  },
+  "star-atlas-score": {
+   "canComeBackUsd": 14136,
+   "notOnJupiterUsd": 14136,
+   "wallets": 1261
+  },
+  "orca-whirlpool-idle": {
+   "canComeBackUsd": 7501870,
+   "notOnJupiterUsd": 0,
+   "wallets": 16200
+  },
+  "raydium-clmm-idle": {
+   "canComeBackUsd": 11457448,
+   "notOnJupiterUsd": 0,
+   "wallets": 13781
+  },
+  "meteora-dlmm-idle": {
+   "canComeBackUsd": 8189209,
+   "notOnJupiterUsd": 0,
+   "wallets": 19229
+  },
+  "meteora-damm-v2-idle": {
+   "canComeBackUsd": 2809505,
+   "notOnJupiterUsd": 0,
+   "wallets": 17450
+  }
+ },
+ "allSources": {
+  "allbridge": {
+   "canComeBackUsd": 718505,
+   "notOnJupiterUsd": 718505,
+   "wallets": 4536
+  },
+  "friktion": {
+   "canComeBackUsd": 2500649,
+   "notOnJupiterUsd": 2500649,
+   "wallets": 4231
+  },
+  "saber": {
+   "canComeBackUsd": 4767267,
+   "notOnJupiterUsd": 2486130,
+   "wallets": 4581
+  },
+  "francium": {
+   "canComeBackUsd": 584064,
+   "notOnJupiterUsd": 584064,
+   "wallets": 5966
+  },
+  "port": {
+   "canComeBackUsd": 187150,
+   "notOnJupiterUsd": 187150,
+   "wallets": 1657
+  },
+  "orca-aquafarm": {
+   "canComeBackUsd": 3561734,
+   "notOnJupiterUsd": 3561734,
+   "wallets": 5742
+  },
+  "cropper": {
+   "canComeBackUsd": 86756,
+   "notOnJupiterUsd": 86756,
+   "wallets": 1289
+  },
+  "drift-v1": {
+   "canComeBackUsd": 497135,
+   "notOnJupiterUsd": 497135,
+   "wallets": 1644
+  },
+  "serum": {
+   "canComeBackUsd": 13089032,
+   "notOnJupiterUsd": 13089032,
+   "wallets": 56347
+  },
+  "larix": {
+   "canComeBackUsd": 1073324,
+   "notOnJupiterUsd": 1073324,
+   "wallets": 3882
+  },
+  "solanart": {
+   "canComeBackUsd": 219852,
+   "notOnJupiterUsd": 219852,
+   "wallets": 1820
+  },
+  "hubble": {
+   "canComeBackUsd": 1208055,
+   "notOnJupiterUsd": 834928,
+   "wallets": 1241
+  },
+  "katana": {
+   "canComeBackUsd": 1305824,
+   "notOnJupiterUsd": 1305824,
+   "wallets": 7986
+  },
+  "hedge": {
+   "canComeBackUsd": 1635712,
+   "notOnJupiterUsd": 1635712,
+   "wallets": 92
+  },
+  "jet-v1": {
+   "canComeBackUsd": 142304,
+   "notOnJupiterUsd": 142304,
+   "wallets": 1541
+  },
+  "metaplex-auction": {
+   "canComeBackUsd": 827154,
+   "notOnJupiterUsd": 827154,
+   "wallets": 2648
+  },
+  "metaplex-nft": {
+   "canComeBackUsd": 0,
+   "notOnJupiterUsd": 0,
+   "wallets": 469
+  },
+  "orca-v1": {
+   "canComeBackUsd": 154685,
+   "notOnJupiterUsd": 154685,
+   "wallets": 3387
+  },
+  "atrix": {
+   "canComeBackUsd": 72596,
+   "notOnJupiterUsd": 72596,
+   "wallets": 986
+  },
+  "parrot-claims": {
+   "canComeBackUsd": 66607,
+   "notOnJupiterUsd": 66607,
+   "wallets": 202
+  },
+  "jet-v2": {
+   "canComeBackUsd": 222512,
+   "notOnJupiterUsd": 222512,
+   "wallets": 119
+  },
+  "almond": {
+   "canComeBackUsd": 141947,
+   "notOnJupiterUsd": 141947,
+   "wallets": 150
+  },
+  "crema": {
+   "canComeBackUsd": 98585,
+   "notOnJupiterUsd": 98585,
+   "wallets": 123
+  },
+  "program-buffers": {
+   "canComeBackUsd": 537634,
+   "notOnJupiterUsd": 537634,
+   "wallets": 1587
+  },
+  "candy-machine": {
+   "canComeBackUsd": 2613830,
+   "notOnJupiterUsd": 2613830,
+   "wallets": 11921
+  },
+  "vote-dead": {
+   "canComeBackUsd": 3750709,
+   "notOnJupiterUsd": 3750709,
+   "wallets": 5524
+  },
+  "dead-lsts": {
+   "canComeBackUsd": 401138,
+   "notOnJupiterUsd": 401138,
+   "wallets": 31
+  },
+  "marinade-tickets": {
+   "canComeBackUsd": 97120,
+   "notOnJupiterUsd": 0,
+   "wallets": 714
+  },
+  "tensor": {
+   "canComeBackUsd": 275476,
+   "notOnJupiterUsd": 0,
+   "wallets": 2969
+  },
+  "magic-eden": {
+   "canComeBackUsd": 1707784,
+   "notOnJupiterUsd": 0,
+   "wallets": 11815
+  },
+  "jupiter-lo-v1": {
+   "canComeBackUsd": 599902,
+   "notOnJupiterUsd": 0,
+   "wallets": 6741
+  },
+  "tribeca": {
+   "canComeBackUsd": 1848,
+   "notOnJupiterUsd": 0,
+   "wallets": 147
+  },
+  "realms": {
+   "canComeBackUsd": 1123871,
+   "notOnJupiterUsd": 0,
+   "wallets": 876
+  },
+  "bonfida-vesting": {
+   "canComeBackUsd": 1936706,
+   "notOnJupiterUsd": 1936706,
+   "wallets": 163
+  },
+  "streamflow": {
+   "canComeBackUsd": 7402579,
+   "notOnJupiterUsd": 0,
+   "wallets": 3020
+  },
+  "serum-orders": {
+   "canComeBackUsd": 450874,
+   "notOnJupiterUsd": 450874,
+   "wallets": 15560
+  },
+  "unused-programs": {
+   "canComeBackUsd": 2352946,
+   "notOnJupiterUsd": 2352946,
+   "wallets": 5089
+  },
+  "wormhole": {
+   "canComeBackUsd": 1496428,
+   "notOnJupiterUsd": 1496428,
+   "wallets": 1764
+  },
+  "metaplex-auction-sales": {
+   "canComeBackUsd": 4088,
+   "notOnJupiterUsd": 4088,
+   "wallets": 29
+  },
+  "metaplex-fixed-price": {
+   "canComeBackUsd": 5781,
+   "notOnJupiterUsd": 5781,
+   "wallets": 47
+  },
+  "psyoptions": {
+   "canComeBackUsd": 743986,
+   "notOnJupiterUsd": 743986,
+   "wallets": 555
+  },
+  "armada": {
+   "canComeBackUsd": 507168,
+   "notOnJupiterUsd": 507168,
+   "wallets": 291
+  },
+  "ratex": {
+   "canComeBackUsd": 155061,
+   "notOnJupiterUsd": 0,
+   "wallets": 1907
+  },
+  "01-exchange": {
+   "canComeBackUsd": 107420,
+   "notOnJupiterUsd": 0,
+   "wallets": 1237
+  },
+  "amulet": {
+   "canComeBackUsd": 16041,
+   "notOnJupiterUsd": 16041,
+   "wallets": 73
+  },
+  "openbook-v1": {
+   "canComeBackUsd": 337810,
+   "notOnJupiterUsd": 337810,
+   "wallets": 50146
+  },
+  "serum-rent": {
+   "canComeBackUsd": 3281373,
+   "notOnJupiterUsd": 3281373,
+   "wallets": 480451
+  },
+  "lookup-tables": {
+   "canComeBackUsd": 41323,
+   "notOnJupiterUsd": 41323,
+   "wallets": 3571
+  },
+  "stake-inactive": {
+   "canComeBackUsd": 3275079760,
+   "notOnJupiterUsd": 0,
+   "wallets": 89551,
+   "notInTotals": true
+  },
+  "auction-house-fees": {
+   "canComeBackUsd": 127482,
+   "notOnJupiterUsd": 127482,
+   "wallets": 171
+  },
+  "gem-farm": {
+   "canComeBackUsd": 24338,
+   "notOnJupiterUsd": 24338,
+   "wallets": 150
+  },
+  "stakepoint": {
+   "canComeBackUsd": 145494,
+   "notOnJupiterUsd": 145494,
+   "wallets": 247
+  },
+  "raydium-farms": {
+   "canComeBackUsd": 9145417,
+   "notOnJupiterUsd": 0,
+   "wallets": 29465
+  },
+  "raydium-staking": {
+   "canComeBackUsd": 74493563,
+   "notOnJupiterUsd": 0,
+   "wallets": 42995,
+   "notInTotals": true
+  },
+  "serum-old": {
+   "canComeBackUsd": 454316,
+   "notOnJupiterUsd": 454316,
+   "wallets": 515
+  },
+  "quarry-other": {
+   "canComeBackUsd": 1385083,
+   "notOnJupiterUsd": 0,
+   "wallets": 2260
+  },
+  "mercurial": {
+   "canComeBackUsd": 487910,
+   "notOnJupiterUsd": 0,
+   "wallets": 454
+  },
+  "token-swap": {
+   "canComeBackUsd": 186668,
+   "notOnJupiterUsd": 186668,
+   "wallets": 1348
+  },
+  "aldrin": {
+   "canComeBackUsd": 19184,
+   "notOnJupiterUsd": 19184,
+   "wallets": 235
+  },
+  "audaces": {
+   "canComeBackUsd": 13681,
+   "notOnJupiterUsd": 13681,
+   "wallets": 131
+  },
+  "sendit": {
+   "canComeBackUsd": 31503,
+   "notOnJupiterUsd": 31503,
+   "wallets": 29
+  },
+  "meteora-dlmm-rent": {
+   "canComeBackUsd": 345603,
+   "notOnJupiterUsd": 345603,
+   "wallets": 32629
+  },
+  "token-2022-withheld": {
+   "canComeBackUsd": 50084,
+   "notOnJupiterUsd": 50084,
+   "wallets": 89
+  },
+  "kamino-farms-rent": {
+   "canComeBackUsd": 57838,
+   "notOnJupiterUsd": 57838,
+   "wallets": 26770
+  },
+  "durable-nonces": {
+   "canComeBackUsd": 41229,
+   "notOnJupiterUsd": 41229,
+   "wallets": 16283
+  },
+  "mango-v4-rent": {
+   "canComeBackUsd": 31960,
+   "notOnJupiterUsd": 31960,
+   "wallets": 7370
+  },
+  "meteora-damm-v2-rent": {
+   "canComeBackUsd": 15247,
+   "notOnJupiterUsd": 15247,
+   "wallets": 1576
+  },
+  "orca-whirlpool-rent": {
+   "canComeBackUsd": 6082,
+   "notOnJupiterUsd": 6082,
+   "wallets": 1113
+  },
+  "raydium-clmm-rent": {
+   "canComeBackUsd": 5160,
+   "notOnJupiterUsd": 5160,
+   "wallets": 999
+  },
+  "clockwork-threads": {
+   "canComeBackUsd": 4138,
+   "notOnJupiterUsd": 4138,
+   "wallets": 25
+  },
+  "zebec": {
+   "canComeBackUsd": 11884,
+   "notOnJupiterUsd": 11884,
+   "wallets": 206
+  },
+  "meanfi": {
+   "canComeBackUsd": 2052,
+   "notOnJupiterUsd": 2052,
+   "wallets": 50
+  },
+  "magic-eden-pools": {
+   "canComeBackUsd": 437970,
+   "notOnJupiterUsd": 368840,
+   "wallets": 5948
+  },
+  "hyperspace": {
+   "canComeBackUsd": 145319,
+   "notOnJupiterUsd": 145319,
+   "wallets": 816
+  },
+  "magic-eden-launchpad": {
+   "canComeBackUsd": 68009,
+   "notOnJupiterUsd": 68009,
+   "wallets": 409
+  },
+  "sandglass": {
+   "canComeBackUsd": 39469,
+   "notOnJupiterUsd": 0,
+   "wallets": 134
+  },
+  "sharky": {
+   "canComeBackUsd": 5905,
+   "notOnJupiterUsd": 0,
+   "wallets": 1918
+  },
+  "citrus": {
+   "canComeBackUsd": 3931,
+   "notOnJupiterUsd": 0,
+   "wallets": 8
+  },
+  "hydra": {
+   "canComeBackUsd": 3449,
+   "notOnJupiterUsd": 3449,
+   "wallets": 104
+  },
+  "formfunction-editions": {
+   "canComeBackUsd": 3189,
+   "notOnJupiterUsd": 3189,
+   "wallets": 523
+  },
+  "pump-creator-fees": {
+   "canComeBackUsd": 948934,
+   "notOnJupiterUsd": 0,
+   "wallets": 89211
+  },
+  "meteora-lock-fees": {
+   "canComeBackUsd": 293199,
+   "notOnJupiterUsd": 0,
+   "wallets": 10571
+  },
+  "raydium-locked-fees": {
+   "canComeBackUsd": 226126,
+   "notOnJupiterUsd": 226126,
+   "wallets": 1462
+  },
+  "launchlab-creator-fees": {
+   "canComeBackUsd": 12461,
+   "notOnJupiterUsd": 12461,
+   "wallets": 2454
+  },
+  "meteora-dbc-fees": {
+   "canComeBackUsd": 12124,
+   "notOnJupiterUsd": 3459,
+   "wallets": 465
+  },
+  "raydium-creator-fees": {
+   "canComeBackUsd": 8663,
+   "notOnJupiterUsd": 8663,
+   "wallets": 107
+  },
+  "realms-proposal-deposits": {
+   "canComeBackUsd": 3187,
+   "notOnJupiterUsd": 3187,
+   "wallets": 43
+  },
+  "aurory-staking": {
+   "canComeBackUsd": 92413,
+   "notOnJupiterUsd": 0,
+   "wallets": 2390
+  },
+  "strata-bonding": {
+   "canComeBackUsd": 108813,
+   "notOnJupiterUsd": 108813,
+   "wallets": 1774
+  },
+  "star-atlas-polis-locker": {
+   "canComeBackUsd": 9364,
+   "notOnJupiterUsd": 0,
+   "wallets": 874
+  },
+  "star-atlas-atlas-staking": {
+   "canComeBackUsd": 16506,
+   "notOnJupiterUsd": 0,
+   "wallets": 1457
+  },
+  "star-atlas-score": {
+   "canComeBackUsd": 14136,
+   "notOnJupiterUsd": 14136,
+   "wallets": 1261
+  },
+  "orca-whirlpool-idle": {
+   "canComeBackUsd": 7501870,
+   "notOnJupiterUsd": 0,
+   "wallets": 16200
+  },
+  "raydium-clmm-idle": {
+   "canComeBackUsd": 11457448,
+   "notOnJupiterUsd": 0,
+   "wallets": 13781
+  },
+  "meteora-dlmm-idle": {
+   "canComeBackUsd": 8189209,
+   "notOnJupiterUsd": 0,
+   "wallets": 19229
+  },
+  "meteora-damm-v2-idle": {
+   "canComeBackUsd": 2809505,
+   "notOnJupiterUsd": 0,
+   "wallets": 17450
+  }
+ },
+ "canComeBackUsd": 74987433,
+ "hiddenUsd": 21038397,
+ "wallets": 840278,
+ "walletsNotInSiteData": 766168,
+ "combined": {
+  "canComeBackUsd": 108113899,
+  "hiddenUsd": 51524614,
+  "wallets": 868990
+ }
+}

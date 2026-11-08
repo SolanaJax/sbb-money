@@ -1,0 +1,13 @@
+.env
+.env.*
+node_modules
+.DS_Store
+# Scan output: rebuilt by scanner/run.js (one file is over GitHub's 100 MB limit). v2/lookup-extra is built from it.
+scanner/out/
+# Screenshots, demo recordings and saved Jupiter responses from tools/.
+tools/shots/
+tools/video/
+tools/jup-check*/
+*.mp4
+# Copies of the live site's data that build-index.js and some tools compare against.
+downloads/
